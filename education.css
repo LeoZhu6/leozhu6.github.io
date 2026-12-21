@@ -1,0 +1,59 @@
+#education { max-width:1080px; margin:auto; padding:60px var(--gutter) 0; }
+.directory { display:flex; align-items:center; gap:36px; padding:24px 0; border-bottom:1px solid var(--ink); }
+.directory h1,.date { font:500 12px var(--sans); letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.directory h1 { margin-right:auto; color:var(--ink); }
+.directory nav { display:flex; gap:28px; }
+.directory a,#education button { font:400 14px var(--sans); color:var(--ink-60); text-decoration:none; }
+.directory a:hover,.directory a[aria-current] { color:var(--bg-dark); text-decoration:underline; text-underline-offset:6px; }
+#education button { background:none; border:none; display:flex; align-items:center; gap:7px; cursor:pointer; color:var(--accent); }
+#education article { display:grid; grid-template-columns:1.22fr 1fr; gap:9%; align-items:center; padding:76px 0; border-bottom:1px solid var(--border); scroll-margin-top:64px; }
+#education article:nth-of-type(even) { grid-template-columns:1fr 1.22fr; }
+#education article:nth-of-type(even) figure { grid-area:1/1; }
+#education h2 { margin:18px 0 22px; }
+#education em { color:var(--accent); }
+#education h3 { font:500 clamp(22px,2vw,27px)/1.25 var(--serif); max-width:27ch; }
+.story p:not(.date) { margin:20px 0 26px; scroll-margin-top:160px; }
+.story dl { border-top:1px solid var(--border); padding-top:18px; display:grid; grid-template-columns:max-content 1fr; gap:8px 28px; font:400 14px/1.55 var(--sans); }
+.story dt { color:var(--ink-60); }
+#education figure { position:relative; }
+#education figure a { text-decoration:none; color:var(--ink-60); }
+#education figure img { width:100%; display:block; aspect-ratio:4/5; object-fit:cover; height:auto; }
+#education #shanghai img { aspect-ratio:1.15; }
+#education figure span { display:flex; justify-content:space-between; font:italic 16px var(--serif); margin-top:12px; }
+#education figure b { font:400 13px var(--sans); color:var(--accent); }
+#education figure a:hover b { text-decoration:underline; }
+.seal { position:absolute; width:29%; left:-14%; top:-6%; transform:rotate(-17deg); color:var(--bg-dark); background:var(--bg); border-radius:50%; fill:none; stroke:currentColor; stroke-width:1.6; pointer-events:none; }
+.seal text { font:600 11px var(--sans); letter-spacing:.17em; fill:currentColor; stroke:none; text-anchor:middle; }
+.notebook { transform:rotate(2deg); background:repeating-linear-gradient(transparent 0 27px,#72826b29 27px 28px),#fffdf5; padding:24px; box-shadow:1px 5px 16px #42341d13; text-align:center; font:italic 19px 'Segoe Print',var(--serif); }
+.notebook path { fill:none; stroke:var(--ink); stroke-width:1.5; }
+.notebook path:nth-of-type(3) {stroke:var(--accent-warm);stroke-width:3;}
+.notebook path:nth-of-type(4) {stroke:var(--accent);stroke-width:3;}
+#education dialog { margin:auto; border:none; width:min(94vw,980px); background:var(--bg); padding:24px; }
+#education dialog::backdrop { background:#17271eb0; }
+#education #close-map { margin-left:auto; font-size:32px; padding:4px 12px; }
+body:has(#education dialog[open]) { overflow:hidden; }
+@media(max-width:760px) {
+  #education { padding-inline:20px; }
+  .directory { flex-wrap:wrap; gap:16px; padding:16px 0; }
+  .directory nav { order:3; width:100%; justify-content:space-between; gap:4px; }
+  .directory a { font-size:clamp(12px,3.4vw,14px); }
+  #education article,#education article:nth-of-type(even) { grid-template-columns:1fr; gap:32px; padding:42px 0; }
+  #education article:nth-of-type(even) figure { grid-area:auto; }
+  #education figure img { aspect-ratio:1.28; }
+  .seal { width:23%; left:auto; right:3%; top:-10%; }
+  .story dl { column-gap:14px; }
+  .date { font-size:11px; letter-spacing:.09em; }
+
+  #education dialog { padding:8px; }
+  .atlas p { position:static; text-align:right; }
+  .atlas .label { transform-box:fill-box; transform-origin:center; scale:1.52; }
+}
+.atlas svg {width:100%;display:block;}
+.atlas path {stroke:var(--accent);fill:none;}
+.atlas .route {stroke:var(--accent-warm);stroke-dasharray:4 5;}
+.atlas circle {fill:var(--accent-warm);stroke:white;}
+.atlas rect {fill:var(--bg);stroke:var(--border);}
+.atlas text {text-anchor:middle;font:500 14px var(--sans);}
+.atlas a:is(:hover,:focus-visible,[aria-current]) rect {fill:var(--bg-dark);}
+.atlas a:is(:hover,:focus-visible,[aria-current]) text {fill:white;}
+.atlas p {font-size:12px;color:var(--ink-60);text-align:right;}

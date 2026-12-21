@@ -3,30 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Runze Zhu is an HKUST student pursuing a BBA in Finance and a BEng in Bioengineering, building AI-driven biotech market analytics tools and working across healthcare investment banking, venture research, and platform strategy.">
+<meta name="description" content="Runze Zhu is an HKUST student pursuing a BBA in Finance with an additional major in Bioengineering, building AI-driven biotech market analytics tools and working across healthcare investment banking, venture research, and platform strategy.">
 <meta property="og:title" content="Runze Zhu — Biotech Finance Builder">
 <meta property="og:description" content="Finance, biotechnology, and AI-driven research workflows — from healthcare M&A case decks to BioMarket Tracker.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leozhu6.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Runze Zhu — Biotech Finance Builder">
-<meta name="twitter:description" content="HKUST student pursuing a BBA in Finance and a BEng in Bioengineering, building at the intersection of biotech finance and AI analytics.">
+<meta name="twitter:description" content="HKUST student pursuing a BBA in Finance with an additional major in Bioengineering, building at the intersection of biotech finance and AI analytics.">
 <title>Runze Zhu — About</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@300;400;450;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script defer src="navigation.js"></script>
+<script defer src="hero.js"></script>
 </head>
 <body>
 <!-- Navigation -->
 <nav class="nav" id="nav">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo">Runze Zhu</a>
-    <ul class="nav-links">
-      <li><a href="index.html">About</a></li>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="pages">Menu</button>
+    <ul class="nav-links" id="pages">
+      <li><a href="index.html" aria-current="page">About</a></li>
       <li><a href="education.html">Education</a></li>
       <li><a href="work.html">Work</a></li>
       <li><a href="experience.html">Experience</a></li>
+      <li><a href="beyond.html">Beyond</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <a href="contact.html" class="nav-btn">Get in touch</a>
@@ -35,32 +39,54 @@
 <!-- Hero -->
 <section class="hero">
   <div class="hero-inner">
-    <p class="hero-label">HKUST · BBA in Finance &amp; BEng in Bioengineering</p>
-    <h1 class="hero-title">
-      Biotech finance,<br>
-      <em>translated into investable insight.</em>
-    </h1>
-    <p class="hero-sub">
-      I'm pursuing a BBA in Finance and a BEng in Bioengineering at HKUST, and build AI-driven research workflows
-      for biotech markets, healthcare investing, and platform strategy.
-    </p>
+    <div class="intro">
+      <div>
+        <p class="hero-label">HKUST · Finance &amp; Bioengineering</p>
+        <h1 class="hero-title">Hi, I'm <em>Leo.</em></h1>
+        <p class="hero-sub">
+          I study markets, explore biology, and occasionally
+          <a href="beyond.html#curling">throw stones on ice.</a>
+        </p>
+      </div>
+      <div class="study" hidden>
+        <button type="button" class="study-art" aria-label="Switch between DNA and illustrative market data">
+          <svg viewBox="0 0 480 230" aria-hidden="true">
+            <g id="plot"></g>
+            <g id="bonds"></g>
+            <path id="strand-a" fill="none" stroke="var(--accent)" stroke-width="3"/>
+            <path id="strand-b" fill="none" stroke="var(--accent-warm)" stroke-width="2.5"/>
+            <g id="atoms"></g>
+            <g id="probe" visibility="hidden">
+              <path d="M0 45V203" stroke="currentColor" stroke-dasharray="3 4"/>
+              <circle r="5" fill="var(--accent)" stroke="var(--bg)" stroke-width="2"/>
+              <text y="32" text-anchor="middle"></text>
+            </g>
+          </svg>
+        </button>
+        <div class="study-controls">
+          <button type="button" data-view="0" aria-pressed="true">DNA</button>
+          <button type="button" data-view="1" aria-pressed="false">Markets</button>
+          <button type="button" id="playback">Pause</button>
+        </div>
+      </div>
+    </div>
     <div class="hero-stats hero-stats--proof">
-      <div class="hero-stat">
-        <span class="hero-stat-val">HKUST</span>
-        <span class="hero-stat-lbl">BBA in Finance · BEng in Bioengineering</span>
-      </div>
-      <div class="hero-stat">
-        <span class="hero-stat-val">Healthcare IB</span>
-        <span class="hero-stat-lbl">Haoyue Capital</span>
-      </div>
-      <div class="hero-stat">
-        <span class="hero-stat-val">Top 10 / 90</span>
+      <a class="hero-stat" href="education.html" aria-label="3.86 / 4.3 HKUST CGA">
+        <span class="hero-stat-val"><span data-count="3.86">3.86</span> / 4.3</span>
+        <span class="hero-stat-lbl">HKUST CGA</span>
+      </a>
+      <a class="hero-stat" href="education.html#majors" aria-label="2 Majors · Finance &amp; Bioengineering">
+        <span class="hero-stat-val"><span data-count="2">2</span></span>
+        <span class="hero-stat-lbl">Majors · Finance &amp; Bioengineering</span>
+      </a>
+      <a class="hero-stat" href="work.html#agilis" aria-label="Top 10 / 90 VCOC Investment Challenge">
+        <span class="hero-stat-val">Top <span data-count="10">10</span> / 90</span>
         <span class="hero-stat-lbl">VCOC Investment Challenge</span>
-      </div>
-      <div class="hero-stat">
-        <span class="hero-stat-val">Live Product</span>
-        <span class="hero-stat-lbl">BioMarket Tracker</span>
-      </div>
+      </a>
+      <a class="hero-stat" href="beyond.html#curling" aria-label="6+ Years of curling">
+        <span class="hero-stat-val"><span data-count="6">6</span>+</span>
+        <span class="hero-stat-lbl">Years of curling</span>
+      </a>
     </div>
     <div class="hero-actions">
       <a href="work.html" class="btn-primary">View selected work</a>
@@ -92,13 +118,13 @@
       </div>
       <div class="about-text">
         <p class="reveal reveal-delay-2">
-          I'm pursuing a BBA in Finance and a BEng in Bioengineering at
-          <span class="hl">HKUST</span>, with a <span class="hl-accent">CGA: 3.856 / 4.3</span>
-          (Dean's List). Originally from Shanghai, I'm fascinated by how capital
+          I'm pursuing a BBA in Finance with an additional major in Bioengineering at
+          <span class="hl">HKUST</span>, with a <span class="hl-accent">CGA of 3.86 / 4.3</span>
+          (Dean's List, Fall 2025 and Spring 2026). Originally from Shanghai, I'm fascinated by how capital
           markets can accelerate life sciences innovation.
         </p>
         <p class="reveal reveal-delay-3">
-          I'm currently interning with <span class="hl">Tencent Ads</span>, researching AI advertising,
+          During my internship at <span class="hl">Tencent Ads</span>, I researched AI advertising,
           platform monetization, and competitive dynamics. Previously, I completed a
           <span class="hl">healthcare investment banking internship at Haoyue Capital</span>,
           where I prepared M&amp;A case decks covering transaction rationale, valuation logic,
@@ -107,10 +133,10 @@
           out of 90 competing teams.
         </p>
         <p class="reveal reveal-delay-4">
-          On campus, I serve as <span class="hl">Operations Secretary</span> at MSSSUG
+          On campus, I serve as <span class="hl">Operations Secretary</span> at MSSSUG,
           where I coordinated volunteer schedules and reconciled inventory for
           <span class="hl-accent">134 participants and 352 boxes</span> during Summer Storage.
-          I also served as a Student Helper at the HKUST Undergraduate Admissions Office.
+          I also served as a Student Helper for HKUST Undergraduate Admissions in Fall 2025 and shared interview tips with applicants in early 2026. In November 2026, I was selected as a Student Ambassador.
         </p>
       </div>
     </div>

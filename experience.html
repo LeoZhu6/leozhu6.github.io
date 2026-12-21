@@ -3,145 +3,119 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Runze Zhu is an HKUST student pursuing a BBA in Finance and a BEng in Bioengineering, building AI-driven biotech market analytics tools and working across healthcare investment banking, venture research, and platform strategy.">
+<meta name="description" content="Runze Zhu is an HKUST student pursuing a BBA in Finance with an additional major in Bioengineering, building AI-driven biotech market analytics tools and working across healthcare investment banking, venture research, and platform strategy.">
 <meta property="og:title" content="Runze Zhu — Biotech Finance Builder">
 <meta property="og:description" content="Finance, biotechnology, and AI-driven research workflows — from healthcare M&A case decks to BioMarket Tracker.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leozhu6.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Runze Zhu — Biotech Finance Builder">
-<meta name="twitter:description" content="HKUST student pursuing a BBA in Finance and a BEng in Bioengineering, building at the intersection of biotech finance and AI analytics.">
+<meta name="twitter:description" content="HKUST student pursuing a BBA in Finance with an additional major in Bioengineering, building at the intersection of biotech finance and AI analytics.">
 <title>Runze Zhu — Experience</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@300;400;450;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script defer src="navigation.js"></script>
+<link rel="stylesheet" href="experience.css">
+<script defer src="experience.js"></script>
 </head>
 <body>
 <!-- Navigation -->
 <nav class="nav" id="nav">
   <div class="nav-inner">
     <a href="index.html" class="nav-logo">Runze Zhu</a>
-    <ul class="nav-links">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="pages">Menu</button>
+    <ul class="nav-links" id="pages">
       <li><a href="index.html">About</a></li>
       <li><a href="education.html">Education</a></li>
       <li><a href="work.html">Work</a></li>
-      <li><a href="experience.html">Experience</a></li>
+      <li><a href="experience.html" aria-current="page">Experience</a></li>
+      <li><a href="beyond.html">Beyond</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <a href="contact.html" class="nav-btn">Get in touch</a>
   </div>
 </nav>
-<main style="padding-top: 72px;">
-<!-- Experience -->
-<section class="section section--bg" id="experience">
-  <div class="section-inner">
-    <p class="section-eyebrow reveal">Experience</p>
-    <h2 class="section-title reveal reveal-delay-1">What I've <em>done.</em></h2>
-
-    <div class="exp-list">
-
-      <div class="exp-item reveal reveal-delay-2">
-        <div class="exp-meta">
-          <div class="exp-org">Tencent</div>
-          <div class="exp-date">Jun 2026 – Present<br>Shanghai, China</div>
-        </div>
-        <div class="exp-body">
-          <div class="exp-title">Tencent Ads Intern</div>
-          <div class="exp-role">Corporate Development Group · Tencent Ads Division</div>
-          <ul class="exp-bullets">
-            <li>Conduct research on AI advertising, focusing on platform monetization and competitive dynamics</li>
-          </ul>
-          <div>
-            <span class="tag">AI Advertising</span>
-            <span class="tag">Platform Monetization</span>
-            <span class="tag">Competitive Research</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="exp-item reveal reveal-delay-2">
-        <div class="exp-meta">
-          <div class="exp-org">Haoyue Capital</div>
-          <div class="exp-date">Jan – Feb 2026<br>Shanghai, China</div>
-        </div>
-        <div class="exp-body">
-          <div class="exp-title">Investment Banking Intern</div>
-          <div class="exp-role">Healthcare &amp; Life Sciences · Investment Banking</div>
-          <ul class="exp-bullets">
-            <li>Prepared healthcare M&amp;A case decks on WuXi XDC's acquisition of TOT BIOPHARM and Sino Biopharmaceutical's acquisition of HYGieia</li>
-            <li>Covered transaction rationale, valuation logic, and deal structure to support healthcare investment banking analysis</li>
-          </ul>
-          <div>
-            <span class="tag">M&amp;A</span>
-            <span class="tag">Valuation</span>
-            <span class="tag">Healthcare IB</span>
-            <span class="tag">Due Diligence</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="exp-item reveal reveal-delay-2">
-        <div class="exp-meta">
-          <div class="exp-org">VCOC 2026</div>
-          <div class="exp-date">Spring 2026<br>Hong Kong</div>
-        </div>
-        <div class="exp-body">
-          <div class="exp-title">Core Team Member</div>
-          <div class="exp-role">HKSTP Capital Investment Challenge</div>
-          <ul class="exp-bullets">
-            <li>Advanced to <strong>Top 10</strong> among 90 teams by leading product due diligence and supporting investment pitch development</li>
-            <li>Supported market sizing and valuation work to connect product logic with investment decision-making</li>
-          </ul>
-          <div>
-            <span class="tag">Venture Capital</span>
-            <span class="tag">Pitch Deck</span>
-            <span class="tag">Cross-functional</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="exp-item reveal reveal-delay-2">
-        <div class="exp-meta">
-          <div class="exp-org">MSSSUG</div>
-          <div class="exp-date">Sep 2025 – Present<br>Hong Kong</div>
-        </div>
-        <div class="exp-body">
-          <div class="exp-title">Operations Secretary</div>
-          <div class="exp-role">Mainland Students &amp; Scholars Society, Undergraduate</div>
-          <ul class="exp-bullets">
-            <li>Support society operations, event coordination, and communication with mainland undergraduate students</li>
-            <li>Supported Summer Storage operations by coordinating volunteer schedules and reconciling inventory for <strong>134 participants and 352 boxes</strong></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-item reveal reveal-delay-2">
-        <div class="exp-meta">
-          <div class="exp-org">Curling</div>
-        </div>
-        <div class="exp-body">
-          <div class="exp-title">Competitive Player</div>
-          <ul class="exp-bullets">
-            <li>Trained for 6+ years and won a team championship, developing teamwork, resilience, and pressure-handling skills</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-item reveal reveal-delay-2">
-        <div class="exp-meta">
-          <div class="exp-org">HKUST</div>
-          <div class="exp-date">Fall 2025<br>Hong Kong</div>
-        </div>
-        <div class="exp-body">
-          <div class="exp-title">Student Helper</div>
-          <div class="exp-role">HKUST Undergraduate Admissions Office</div>
-        </div>
-      </div>
-
+<main id="experience">
+  <header class="opening">
+    <h1>Experience<em>.</em></h1>
+    <div class="contact-sheet" aria-label="Photo shortcuts">
+      <a href="#msssug"><img src="assets/experience/storage-389.jpg" alt="Jump to MSSSUG summer storage"></a>
+      <a href="#vcoc"><img src="assets/decks/vcoc-agilis-slide-01.jpg" alt="Jump to the investment challenge"></a>
+      <a href="#tencent"><img src="assets/experience/tencent-388.jpg" alt="Jump to my internship at Tencent"></a>
     </div>
+  </header>
+  <div class="filters" role="group" aria-label="Filter experience" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="internship" aria-pressed="false">Internships</button>
+    <button type="button" data-filter="campus" aria-pressed="false">Campus</button>
+    <button type="button" data-filter="competition" aria-pressed="false">Competitions</button>
+    <output aria-live="polite"></output>
   </div>
-</section>
+  <div class="chronicle">
+    <article id="admissions" data-kind="campus">
+      <div class="when">Fall 2025 – Nov 2026<span>Hong Kong</span></div>
+      <div>
+        <h2>HKUST Admissions</h2>
+        <h3>Student Ambassador &amp; Student Helper</h3>
+        <p>I went from sitting through my own HKUST interview to helping the next group of applicants prepare for theirs.</p>
+        <details><summary>From applicant to ambassador</summary>
+          <p>I started as a student helper in fall 2025. In January and February 2026, I shared interview tips with high school students. In November, I was selected as a student ambassador.</p>
+        </details>
+      </div>
+    </article>
+    <article id="tencent" data-kind="internship">
+      <div class="when">Jun – Aug 2026<span>Shanghai</span></div>
+      <div>
+        <h2>Tencent</h2>
+        <h3>Tencent Ads Intern · Corporate Development Group</h3>
+        <p>Where does an ad fit into a conversation with an AI assistant? At Tencent Ads, I compared how different platforms approach that question and how they make money from advertising.</p>
+      </div>
+    </article>
+    <article id="vcoc" data-kind="competition">
+      <div class="when">Mar 2026<span>Hong Kong</span></div>
+      <div>
+        <h2>Venture Capital on Campus</h2>
+        <h3>Core Team Member · Investment Challenge</h3>
+        <p>Our team finished in the <strong>top 10 out of 90 teams</strong>. I led product due diligence on Agilis and worked with my teammates on market sizing, valuation and the investment pitch.</p>
+        <a class="reference" href="work.html#agilis">Read the Agilis investment memo ↗</a>
+      </div>
+    </article>
+    <article id="haoyue" data-kind="internship">
+      <div class="when">Jan – Feb 2026<span>Shanghai</span></div>
+      <div>
+        <h2>Haoyue Capital</h2>
+        <h3>Healthcare Investment Banking Intern</h3>
+        <p>I put together two healthcare M&amp;A case studies. For each deal, I looked at what the buyer wanted, how it valued the company and how it structured the purchase.</p>
+        <details><summary>Two acquisitions</summary>
+          <p>WuXi XDC and TOT BIOPHARM<br>Sino Biopharmaceutical and HYGieia</p>
+          <a class="reference" href="work.html#transactions">Browse both case decks ↗</a>
+        </details>
+      </div>
+    </article>
+    <article id="msssug" data-kind="campus">
+      <div class="when">Sep 2025 – Present<span>Hong Kong</span></div>
+      <div>
+        <h2>MSSSUG</h2>
+        <h3>Operations Secretary · Mainland Students and Scholars Society, UG Section</h3>
+        <p>How do you keep track of <strong>352 boxes</strong> belonging to <strong>134 students</strong>? I organised volunteer shifts and checked the inventory for our summer storage service.</p>
+        <details><summary>More from campus</summary>
+          <p>During term, I help coordinate events and keep mainland undergraduates informed about society activities.</p>
+          <a class="reference" href="beyond.html#hk">Campus photos ↗</a>
+        </details>
+      </div>
+    </article>
+    <article id="curling" data-kind="competition">
+      <div class="when">6+ years<span>On the ice</span></div>
+      <div>
+        <h2>Curling</h2>
+        <h3>Second · Team champion</h3>
+        <p>I started curling in primary school. I played second and won a championship with my team.</p>
+        <a class="reference" href="beyond.html#curling">Meet the team ↗</a>
+      </div>
+    </article>
+  </div>
 </main>
 <!-- Footer -->
 <footer class="footer">
@@ -159,34 +133,5 @@
   </div>
 </footer>
 
-<script>
-  const revealObserver = new IntersectionObserver(
-    entries => entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        revealObserver.unobserve(entry.target);
-      }
-    }),
-    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
-  );
-
-  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-  const nav = document.getElementById('nav');
-  window.addEventListener('scroll', () => {
-    nav.style.background = window.scrollY > 20
-      ? 'rgba(250,248,244,0.96)'
-      : 'rgba(250,248,244,0.88)';
-  }, { passive: true });
-
-  document.querySelectorAll('.skills-layout, .contact-layout').forEach(grid => {
-    Array.from(grid.children).forEach((child, i) => {
-      if (!child.classList.contains('reveal')) {
-        child.classList.add('reveal', `reveal-delay-${Math.min(i + 1, 5)}`);
-        revealObserver.observe(child);
-      }
-    });
-  });
-</script>
 </body>
 </html>
